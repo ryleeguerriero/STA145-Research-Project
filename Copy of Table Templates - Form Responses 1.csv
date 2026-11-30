@@ -1,0 +1,63 @@
+Timestamp,Score,Do you exercise at all?,"In a typical week, how many times do you exercise?
+
+Please answer only with the number, putting 0 if you do not answer. For example, write ""6"" if you typically workout six times a week. Count all times you exercise, even if it is more than one time per day. ",What are your average daily steps?,"Rate your agreement with the statement: Generally, I would categorize my diet as healthy. ",What is your main form of exercise?,What do you think is the best type of exercise?,"About how many ounces of water do you drink on a typical day? A typical plastic water bottle is around 17 ounces. 
+
+Please answer only with the number. For example, write ""100"" if you typically drink about 100 ounces of water per day. ","How many hours of sleep do you typically get per night?
+
+Please answer only with the number and decimals, if applicable. For example, write ""6.5"" if you typically sleep six and a half hours per night. ",Who do you typically exercise with?,"On average, how many minutes does a typical workout session last for you? Write 0 if you do not exercise.
+
+Please answer only with the number in minutes. For example, if you typically exercise for an hour and 20 minutes, please write ""80""",What is your primary motivation for exercising? ,Where do you usually exercise? ,"What is your resting heart rate (bpm)? (Leave blank if unsure)
+
+
+Please answer only with the number. For example, write ""70"" if your resting heart rate is typically 70.","On average, how many hours do you spend sitting per day? (Leave blank if unsure)
+
+
+Please answer only with the number and decimals, if applicable. For example, write ""4.5"" if you typically spend four and a half hours sitting. ","What was your screen time yesterday in minutes? (For Apple, go to ""Screen time"" in settings, for Android go to digital wellbeing and parental controls). If you don't know or can't figure it out, please leave the question blank. 
+
+
+Please answer only with the number. For example, write ""160"" if your screen time was 2 hours and 40 minutes. ","On average how many hours a day do you spend outdoors? (Leave blank if unsure)
+
+Please answer only with the number and decimals, if applicable. For example, write ""4.5"" if you typically spend four and a half outside. ","On a scale of 1 - 10, how important is the attribute below for your motivation to exercise. 
+
+General Health and Fitness","On a scale of 1 - 10, how important is the attribute below for your motivation to exercise. 
+
+Weight Management (gain or loss)","On a scale of 1 - 10, how important is the attribute below for your motivation to exercise. 
+
+Stress relief","On a scale of 1 - 10, how important is the attribute below for your motivation to exercise. 
+
+Socialization",What best characterizes your gender identity?,"On a scale of 1 - 10, how important is the attribute below for your motivation to exercise. 
+
+Performance/Competition",How would you rate your typical energy levels throughout the day?,"Do you use any wearable technology (e.g., Apple Watch, Fitbit, Garmin) to track your health and fitness data?",What best characterizes your living arrangements during the semester.,Are you a TCNJ student?,"On a scale of 1 to 10, how much does social media content influence your fitness or wellness goals?",Does your social media use have a more positive or negative effect on your health and fitness practices?,How would you rate the impact of your current physical activity habits on your mental well-being?,About how many ounces of water do you drink per day? A typical plastic water bottle is around 17 ounces. 
+10/8/2026 16:31:16,,Yes,6,"Above 8,000",neutral,Walking/Running,,100,7,No one.,60,Weight management (gain or loss),School gym,,2,200,3,8,10,8,1,Woman,7,Moderate,"Yes, daily",I live on campus,Yes,7,About balanced positive and negative,,
+10/8/2026 16:31:16,,No,0,"Above 8,000",disagree,I don't exercise,,150,5,I don't excercise,0,Socializing,I don't excercise,,5,200,3,4,9,1,8,Woman,3,Moderate,"Yes, occasionally",I live on campus,Yes,7,Weakly negative,,
+10/8/2026 16:32:18,,Yes,2,"Above 8,000",disagree,Walking/Running,,,,,,,,,,,,,,,,,,,No,,,,,,
+10/8/2026 16:32:32,,Yes,5,"Above 8,000",neutral,Sports,,80,8,5 more more other people.,120,Performance/competition,School gym,61,4,169,2,8,8,4,6,Woman,9,Moderate,"Yes, daily",I live on campus,Yes,1,Weakly negative,,
+10/8/2026 16:33:19,,Yes,3,"Above 8,000",neutral,Walking/Running,,40oz,6,1 other person.,45,General Health and Fitness,Outdoors,,,200,,9,1,7,7,Woman,1,Moderate,No,I live on campus,Yes,6,About balanced positive and negative,,
+10/8/2026 16:34:00,,Yes,3,"Above 8,000",neutral,Sports,,60,7,No one.,55,General Health and Fitness,School gym,,4,300,2,8,8,5,1,Man,5,Moderate,"Yes, daily",I live on campus,Yes,7,Strongly positive,,
+10/8/2026 16:34:33,,Yes,2,"Above 8,000",neutral,Walking/Running,,17 ounces,6,2 - 5 other people.,120,Stress relief,School gym,,5,480,2,10,5,9,1,Woman,1,Moderate,No,I live on campus,Yes,1,About balanced positive and negative,,
+10/8/2026 16:36:43,,Yes,6,"Above 8,000",agree,Sports,,115,7,5 more more other people.,180,Performance/competition,Outdoors,58,6,185,6.5,9,9,9,9,Woman,9,Moderate,"Yes, occasionally",I live on campus,Yes,9,Weakly positive,,
+10/8/2026 16:39:40,,Yes,6,"Above 8,000",disagree,Sports,,17,6,5 more more other people.,120,Performance/competition,Outdoors,72,,300,2,10,8,10,10,Woman,10,High,"Yes, daily",I live on campus,Yes,2,About balanced positive and negative,,
+10/8/2026 16:40:30,,Yes,6,"Above 8,000",agree,Sports,,40,8,5 more more other people.,150,Performance/competition,Gym outside of school,,6,240,3.5,10,10,6,6,Woman,10,Moderate,No,I live on campus,Yes,1,About balanced positive and negative,,
+10/8/2026 16:57:25,,Yes,3,"Above 8,000",neutral,Walking/Running,,52,8,1 other person.,60,General Health and Fitness,Home,,,294,2.5,8,8,7,8,Woman,5,High,No,I live on campus,Yes,8,About balanced positive and negative,,
+10/8/2026 16:57:27,,Yes,5,"Above 8,000",neutral,Other,,70,8,5 more more other people.,60,Weight management (gain or loss),School gym,65,6,120,3,8,10,7,8,Woman,5,Moderate,"Yes, daily",I live on campus,Yes,10,Weakly negative,,
+10/8/2026 16:58:05,,Yes,12,"Above 8,000",agree,Sports,,60,7,5 more more other people.,180,Performance/competition,Other,85,4,300,1,8,7,10,10,Woman,10,Moderate,"Yes, daily",I live on campus,Yes,5,Weakly positive,,
+10/8/2026 17:04:38,,Yes,6,"Above 8,000",neutral,Sports,,50,6,5 more more other people.,1 hr 45 min,Performance/competition,Outdoors,,5,160,3,8,4,8,8,Woman,9,Moderate,No,I live on campus,Yes,3,About balanced positive and negative,,
+10/8/2026 17:12:08,,Yes,2,"Above 8,000",neutral,Other,,40,7.5,5 more more other people.,45,General Health and Fitness,School gym,,,,,7,5,3,2,Woman,1,Moderate,No,I live on campus,Yes,4,Weakly negative,,
+10/8/2026 17:36:51,,Yes,,"Above 8,000",neutral,Walking/Running,,60,7-8,No one.,45,Stress relief,Outdoors,,5,5,2,7,6,10,5,Woman,3,Moderate,No,I live on campus,Yes,7,About balanced positive and negative,,
+10/8/2026 17:37:18,,Yes,6,"Above 8,000",agree,Sports,,50,7,1 other person.,60,General Health and Fitness,Gym outside of school,80,,420,5,10,9,7,6,Woman,10,High,"Yes, occasionally",I live on campus,Yes,8,Weakly positive,,
+10/8/2026 18:02:22,,Yes,5,"Below 8,000",disagree,Walking/Running,,34,7,1 other person.,20,Stress relief,Outdoors,90,5,512,2,8,8,10,10,Woman,3,Moderate,No,I live on campus,Yes,7,About balanced positive and negative,,
+10/8/2026 18:22:22,,Yes,6,"Above 8,000",agree,Weight Lifting,,65,7,No one.,50,General Health and Fitness,School gym,85,5,525,6,10,7,5,5,Man,8,Moderate,"Yes, daily",I live on campus,Yes,9,About balanced positive and negative,,
+10/8/2026 18:28:08,,Yes,4-5,"Above 8,000",strongly agree,Weight Lifting,,128,7.5,1 other person.,120,General Health and Fitness,School gym,,3.2,300,3.5,9,7,10,3,Man,2,Moderate,No,I live on campus,Yes,8,Strongly positive,,
+10/8/2026 18:40:08,,Yes,,"Above 8,000",agree,Sports,,30,8,5 more more other people.,60,Performance/competition,Outdoors,57,5,9,5,9,6,8,6,Woman,9,High,"Yes, daily",I live on campus,Yes,10,Strongly positive,,
+10/8/2026 18:46:29,,Yes,5,"Above 8,000",agree,Walking/Running,,50,7,1 other person.,90,General Health and Fitness,School gym,,3.5,240,2,8,8,8,4,Woman,4,Moderate,No,I live on campus,Yes,8,About balanced positive and negative,,
+10/8/2026 20:50:56,,Yes,6,"Above 8,000",agree,Walking/Running,,34,8,5 more more other people.,30,Stress relief,Outdoors,54,3,154,4,4,1,8,6,Man,7,Low,"Yes, daily",I live on campus,Yes,1,Weakly negative,,
+10/9/2026 11:51:56,,Yes,6,"Above 8,000",agree,Sports,,90,7,5 more more other people.,60,General Health and Fitness,School gym,80,,7 hrs and 11 mins,,10,9,8,9,Woman,10,High,"Yes, daily",I live on campus,Yes,9,About balanced positive and negative,,
+10/9/2026 12:24:51,,Yes,4,"Below 8,000",neutral,Sports,,68,6,No one.,60,General Health and Fitness,Gym outside of school,,6,160,2,7,9,7,4,Woman,7,Moderate,"Yes, daily",I live off campus with roomates who are TCNJ students,Yes,10,Weakly negative,,
+10/9/2026 12:25:07,,Yes,4,"Below 8,000",neutral,Sports,,60,7,5 more more other people.,180 minutes,Performance/competition,School gym,,,160,1,9,8,9,9,Woman,10,High,"Yes, occasionally",I live on campus,Yes,9,About balanced positive and negative,,
+10/9/2026 12:27:24,,Yes,6,"Above 8,000",agree,Sports,,30,8,2 - 5 other people.,60,General Health and Fitness,Outdoors,,,300,,9,8,9,8,Woman,9,Very High,"Yes, occasionally",I live off campus with roomates who are TCNJ students,Yes,9,About balanced positive and negative,,
+10/9/2026 12:28:05,,Yes,5,"Above 8,000",disagree,Sports,,60,6.5,5 more more other people.,60,Performance/competition,School gym,,6,200,2,9,9,5,7,Woman,9,Moderate,No,I live on campus,Yes,7,Weakly negative,,
+10/9/2026 12:28:22,,Yes,3-4,Don't know,agree,Sports,,36,7-8,5 more more other people.,30,Weight management (gain or loss),Home,,3-4,247,4,9,10,10,1,Woman,6,Moderate,No,I live off campus with roomates who are TCNJ students,Yes,7,Strongly positive,,
+10/9/2026 12:30:19,,Yes,5,"Above 8,000",agree,Sports,,50,6-7,1 other person.,like an hour ,Weight management (gain or loss),Outdoors,,,,like maybe 1 to 2 hours ,8,8,8,8,Woman,8,Moderate,"Yes, occasionally",I live on campus,Yes,10,About balanced positive and negative,,
+10/9/2026 12:31:51,,Yes,4 times a week ,"Above 8,000",agree,Sports,,100,5,5 more more other people.,180 minutes ,General Health and Fitness,Other,,,7 hours ,1,7,10,8,7,Woman,8,Moderate,No,I live on campus,Yes,7,About balanced positive and negative,,
+10/9/2026 12:32:55,,Yes,3,"Above 8,000",neutral,Sports,,60,7,5 more more other people.,180,Performance/competition,School gym,80,,420,2,8,6,8,8,Woman,10,Moderate,No,I live on campus,Yes,5,About balanced positive and negative,,
+10/9/2026 12:35:08,,Yes,3,"Below 8,000",disagree,Sports,,30 oz,5,5 more more other people.,180,Performance/competition,Other,,,288,,8,4,2,9,Woman,10,Low,No,I live off campus with roomates who are TCNJ students,Yes,2,Weakly positive,,
