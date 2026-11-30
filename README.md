@@ -1,77 +1,92 @@
 # STA145-Research-Project
 Statistical analysis and replication package for my research project
-roject Overview
 
-This repository contains the dataset and statistical analysis code for my STA 145 research project at The College of New Jersey. The project examines exercise habits and various health and fitness behaviors through survey responses. The survey explores relationships between physical activity, exercise frequency, diet, hydration, sleep, screen time, and other lifestyle factors.
+Project Overview
 
-The purpose of this replication package is to provide the data and instructions necessary for others to access the dataset and reproduce the statistical analyses conducted for this project.
+This repository contains the dataset and R code used for my STA 145 research project at The College of New Jersey. The project examines exercise habits and lifestyle behaviors, including physical activity, sleep, screen time, diet, hydration, and exercise motivation.
+
+The purpose of this project is to explore relationships between exercise habits and other health-related lifestyle factors using survey data and statistical analysis.
 
 Data Description
 
-The dataset was collected through a survey and contains 33 observations (responses) and 32 variables (columns). The survey gathered information about participants' exercise routines, physical activity levels, and other health-related behaviors.
+The dataset was collected through a survey and contains 33 observations (responses) and 32 variables (columns).
 
-The dataset includes several categories of information:
+The survey includes information about participants' exercise habits, physical activity, and general health and wellness behaviors.
 
-Exercise habits: Whether participants exercise, how frequently they exercise per week, their primary form of exercise, and the average duration of their workouts.
+The primary variables include:
 
-Physical activity: Average daily steps, exercise location, and time spent outdoors.
+Exercise frequency: How many times participants exercise during a typical week.
 
-Health behaviors: Self-reported diet, daily water consumption, hours of sleep, resting heart rate, and daily sitting time.
+Daily steps: Participants' average number of steps per day.
 
-Exercise motivation: Participants' motivations for exercising, including general health and fitness, weight management, stress relief, socialization, and performance or competition.
+Diet: Participants' agreement with the statement that they generally consider their diet healthy.
 
-Lifestyle factors: Screen time, wearable fitness technology usage, energy levels, living arrangements, and social media influence.
+Water consumption: The typical number of ounces of water participants drink daily.
 
-Demographic information: Gender identity and whether participants are students at The College of New Jersey.
+Sleep: The average number of hours participants sleep per night.
 
-The survey includes both quantitative and qualitative variables. Quantitative responses include exercise frequency, workout duration, daily steps, sleep, and numerical ratings. Qualitative responses include exercise type, gender identity, and participants' perceptions of their health and fitness habits.
+Workout duration: The average number of minutes participants spend exercising during a typical workout.
+
+Screen time: The number of minutes participants spent using their devices on the previous day.
+
+Exercise motivation: Participants' ratings of different motivations for exercising, including health and fitness, weight management, stress relief, socialization, and performance or competition.
+
+Additional variables include exercise type, exercise location, resting heart rate, sitting time, outdoor activity, energy levels, wearable technology usage, and social media influence.
 
 Operationalization
 
-The primary concepts in this study were operationalized using self-reported survey questions.
+The study uses self-reported survey responses to measure exercise habits and lifestyle behaviors.
 
-Exercise frequency was measured by asking participants how many times they typically exercise in a week. Physical activity was also measured through average daily steps and the number of minutes spent exercising during a typical workout session.
+Exercise frequency is measured by the number of times participants exercise during a typical week. Workout duration is measured in minutes, while average daily steps are used to represent daily physical activity.
 
-Health-related behaviors were measured through questions about daily water consumption, sleep duration, resting heart rate, sitting time, and participants' perceptions of their diets.
+Sleep is operationalized as the average number of hours participants sleep per night. Screen time is measured in minutes based on participants' device usage from the previous day.
 
-Exercise motivation was measured through numerical ratings on a scale of 1 to 10. Participants rated the importance of general health and fitness, weight management, stress relief, socialization, and performance or competition as motivations for exercising.
+Diet and exercise motivation are measured through survey responses. Participants rate their agreement with statements about their diets and rate the importance of different factors influencing their motivation to exercise on a scale of 1 to 10.
 
-Additional lifestyle variables included daily screen time, time spent outdoors, wearable technology usage, and the perceived influence of social media on fitness and wellness goals.
+Water consumption is measured in ounces per day. Other lifestyle factors, including sitting time, outdoor activity, and energy levels, are measured through additional survey questions.
 
-These variables allow for the examination of relationships between exercise habits and other lifestyle and health behaviors.
+Data Cleaning and Preparation
 
-Data Cleaning
+The original dataset was exported from a survey into a CSV file. It contains 33 responses and 32 variables.
 
-The original dataset contains survey responses exported into a CSV file. The dataset includes both numerical and categorical responses.
+The dataset was imported into RStudio using the readr package and the read_csv() function.
 
-Some questions contain missing responses because participants were instructed to leave certain questions blank if they did not know the answer or could not provide a response.
+The initial data examination was conducted using the following R functions:
 
-The dataset also contains columns with no recorded responses, including the survey score column and two additional questions with no recorded responses. These columns should be excluded from analyses where they are not relevant.
+dim(data) to identify the number of observations and variables.
 
-Before conducting statistical analyses, the dataset should be examined for missing values, inconsistent response formats, and variables that require numerical conversion.
+names(data) to examine the names of the variables.
 
-Missing values should be handled according to the requirements of each statistical analysis rather than automatically replacing them with zero.
+summary(data) to generate descriptive summaries of the dataset.
+
+table() to examine the relationship between screen time and sleep hours through a frequency table.
+
+The initial R script does not perform additional data transformations or remove missing observations. The dataset is examined in its original survey-export format.
+
+Statistical Analysis
+
+RStudio was used to examine the survey dataset and conduct preliminary statistical analysis.
+
+The analysis includes descriptive summaries of the dataset and a frequency table intended to compare participants' screen time and sleep hours.
+
+The readr package was used to import the dataset, while base R functions were used to examine the data and generate the frequency table.
 
 Instructions for Replication
 
-To reproduce the statistical analyses conducted for this project:
+To reproduce the initial data examination and statistical analysis:
 
-Download the dataset (CSV file) and the R script (R file) from this repository.
+Download the CSV dataset and R script from this repository.
 
-Open the R script using RStudio.
+Open the R script in RStudio.
 
-Install and load the necessary R packages used in the analysis.
+Install the readr package if it is not already installed.
 
-Import the CSV dataset into RStudio.
+Ensure the CSV file is saved in the correct working directory and that its filename matches the one specified in the R script.
 
-Set the working directory to the folder containing the downloaded files, if necessary.
-
-Run the R script to reproduce the data preparation, statistical analyses, and results.
-
-The R script contains the code used to analyze the survey data and generate the statistical results presented in the research project.
+Run the R script to import the dataset, examine its dimensions and variable names, generate summary statistics, and create the frequency table.
 
 Repository Contents
 
-Copy of Table Templates - Form Responses 1.csv: The original survey dataset containing 33 responses and 32 variables.
+Copy of Table Templates - Form Responses 1.csv: The original survey dataset containing 33 observations and 32 variables.
 
-guerriero-final_project.R: The R code used to prepare and analyze the dataset and conduct the statistical analyses.
+guerriero-final_project.R: The R script used to import, examine, and analyze the survey dataset.
