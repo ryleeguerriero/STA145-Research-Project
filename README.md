@@ -1,92 +1,67 @@
-# STA145-Research-Project
-Statistical analysis and replication package for my research project
+## Exercise Participation and Sleep Hours: Replication Package
 
-Project Overview
+## Project overview
 
-This repository contains the dataset and R code used for my STA 145 research project at The College of New Jersey. The project examines exercise habits and lifestyle behaviors, including physical activity, sleep, screen time, diet, hydration, and exercise motivation.
+This replication package contains the survey dataset and R script used to examine self-reported exercise participation and sleep hours. The bivariate analysis considers whether reported sleep hours differ according to whether respondents said they exercise.
 
-The purpose of this project is to explore relationships between exercise habits and other health-related lifestyle factors using survey data and statistical analysis.
+**Important:** Confirm that this description matches the exact research question and survey wording in your final paper before submitting. The assignment directions say that the README should closely match the paper's Data section; that section was not included with the files provided here.
 
-Data Description
+## Files in this repository
 
-The dataset was collected through a survey and contains 33 observations (responses) and 32 variables (columns).
+- `data.csv` — the survey response dataset.
+- `guerriero-final_project.R` — R code for importing the data, inspecting and summarizing variables, producing descriptive statistics, conducting the bivariate analysis, creating plots, and running an exploratory ANOVA.
 
-The survey includes information about participants' exercise habits, physical activity, and general health and wellness behaviors.
+## Data and observations
 
-The primary variables include:
+The dataset contains 33 survey responses and 32 columns. The variables include exercise participation and frequency, sleep hours, water intake, activity and lifestyle measures, motivations, and respondent characteristics.
 
-Exercise frequency: How many times participants exercise during a typical week.
+The main variables used in the bivariate analysis are:
 
-Daily steps: Participants' average number of steps per day.
+- **Exercise participation (`any_exercise`):** a categorical survey response indicating whether the respondent exercises (Yes or No).
+- **Sleep hours (`sleep_hours`):** a numeric, self-reported measure of hours of sleep.
 
-Diet: Participants' agreement with the statement that they generally consider their diet healthy.
+The script also reports descriptive statistics for `weekly_exercise` and other numeric variables, along with frequency tables for categorical variables.
 
-Water consumption: The typical number of ounces of water participants drink daily.
+## Operationalization
 
-Sleep: The average number of hours participants sleep per night.
+For the main bivariate analysis, exercise participation is operationalized using `any_exercise`, with the responses retained in their recorded Yes/No categories. Sleep is operationalized using the numeric `sleep_hours` variable. The analysis reports the number of valid observations and the mean, standard deviation, and median sleep hours within each exercise-participation category.
 
-Workout duration: The average number of minutes participants spend exercising during a typical workout.
+`weekly_exercise` is treated as a numeric measure of reported exercise frequency. Other survey variables are included in the dataset and are summarized by the script, but they are not all used in the main bivariate analysis.
 
-Screen time: The number of minutes participants spent using their devices on the previous day.
+## Data cleaning and missing data
 
-Exercise motivation: Participants' ratings of different motivations for exercising, including health and fitness, weight management, stress relief, socialization, and performance or competition.
+The CSV is imported using `readr::read_csv()`. The script checks the dataset dimensions, variable names, structure, summary statistics, and missing-value counts.
 
-Additional variables include exercise type, exercise location, resting heart rate, sitting time, outdoor activity, energy levels, wearable technology usage, and social media influence.
+Missing values are not replaced with invented values. R's `na.rm = TRUE` option is used when calculating numeric descriptive statistics so that available observations are used. The script also reports how many observations are available for the key variables.
 
-Operationalization
+The uploaded dataset contains 33 rows. The `Score`, `best_exercise_type`, `physical_mental`, and `water_ounce` columns contain no observed values. These empty columns are retained in the original CSV for transparency but are not used in the main analysis. There is one missing value in `sleep_hours`.
 
-The study uses self-reported survey responses to measure exercise habits and lifestyle behaviors.
+## Descriptive statistics and bivariate analysis
 
-Exercise frequency is measured by the number of times participants exercise during a typical week. Workout duration is measured in minutes, while average daily steps are used to represent daily physical activity.
+The R script produces:
+1. Dataset dimensions, variable names, structure, and summary output.
+2. A frequency table and percentage distribution for `any_exercise`.
+3. Descriptive statistics (valid n, mean, standard deviation, median, minimum, and maximum) for `sleep_hours` and `weekly_exercise`.
+4. Descriptive statistics for all numeric variables and frequency tables for categorical variables.
+5. A grouped summary of sleep hours by exercise participation.
+6. A plot of sleep hours by exercise participation and a plot showing each respondent's deviation from the overall mean sleep hours.
+7. An exploratory one-way ANOVA of sleep hours by exercise participation.
 
-Sleep is operationalized as the average number of hours participants sleep per night. Screen time is measured in minutes based on participants' device usage from the previous day.
+### Important limitation
 
-Diet and exercise motivation are measured through survey responses. Participants rate their agreement with statements about their diets and rate the importance of different factors influencing their motivation to exercise on a scale of 1 to 10.
+In the provided data, 32 respondents answered Yes to `any_exercise` and only 1 answered No. There are 31 non-missing sleep-hour observations among the Yes respondents and 1 among the No respondents. Because the No group contains only one observation, the group comparison and ANOVA are not sufficiently supported for a reliable inferential conclusion. The ANOVA output is included to document the analysis attempted, but its p-value should not be interpreted as strong evidence of a relationship. This imbalance should be acknowledged in the written project.
 
-Water consumption is measured in ounces per day. Other lifestyle factors, including sitting time, outdoor activity, and energy levels, are measured through additional survey questions.
+## How to reproduce the analysis
 
-Data Cleaning and Preparation
+1. Download or clone this repository.
+2. Open `analysis.R` in RStudio.
+3. Make sure `data.csv` is in the same working directory as `analysis.R`.
+4. Install the required packages if necessary:
 
-The original dataset was exported from a survey into a CSV file. It contains 33 responses and 32 variables.
+   ```r
+   install.packages(c("readr", "dplyr", "ggplot2", "tidyr"))
+   ```
 
-The dataset was imported into RStudio using the readr package and the read_csv() function.
+5. Run the script from top to bottom. It imports `data.csv`, prints the descriptive statistics and frequency tables, creates the plots, and displays the exploratory ANOVA output.
 
-The initial data examination was conducted using the following R functions:
-
-dim(data) to identify the number of observations and variables.
-
-names(data) to examine the names of the variables.
-
-summary(data) to generate descriptive summaries of the dataset.
-
-table() to examine the relationship between screen time and sleep hours through a frequency table.
-
-The initial R script does not perform additional data transformations or remove missing observations. The dataset is examined in its original survey-export format.
-
-Statistical Analysis
-
-RStudio was used to examine the survey dataset and conduct preliminary statistical analysis.
-
-The analysis includes descriptive summaries of the dataset and a frequency table intended to compare participants' screen time and sleep hours.
-
-The readr package was used to import the dataset, while base R functions were used to examine the data and generate the frequency table.
-
-Instructions for Replication
-
-To reproduce the initial data examination and statistical analysis:
-
-Download the CSV dataset and R script from this repository.
-
-Open the R script in RStudio.
-
-Install the readr package if it is not already installed.
-
-Ensure the CSV file is saved in the correct working directory and that its filename matches the one specified in the R script.
-
-Run the R script to import the dataset, examine its dimensions and variable names, generate summary statistics, and create the frequency table.
-
-Repository Contents
-
-Copy of Table Templates - Form Responses 1.csv: The original survey dataset containing 33 observations and 32 variables.
-
-guerriero-final_project.R: The R script used to import, examine, and analyze the survey dataset.
+The analysis was written in R and is intended to be run from the repository's root folder.
